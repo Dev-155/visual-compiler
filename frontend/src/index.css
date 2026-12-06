@@ -1,0 +1,130 @@
+@import "tailwindcss";
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  background-color: #090d14;
+  color: #e2e8f0;
+}
+
+/* Custom thin dark scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #090d14;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1e293b;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #334155;
+}
+
+/* Blockly Obsidian IDE Chrome */
+svg[display="none"],
+.injectionDiv [display="none"] {
+  display: none !important;
+}
+
+.blocklyMainBackground {
+  stroke: none !important;
+}
+
+.blocklyToolbox {
+  background-color: #0e131d !important;
+  border-right: 1px solid #1c2434;
+  padding: 8px 6px;
+  min-width: 148px;
+}
+
+.blocklyToolboxCategoryGroup {
+  gap: 2px;
+}
+
+.blocklyToolboxCategory {
+  border-left-width: 3px !important;
+  border-radius: 0 4px 4px 0;
+  height: auto !important;
+  line-height: 1.4 !important;
+  margin-bottom: 3px;
+  padding: 5px 8px 5px 10px !important;
+  transition: background-color 0.12s ease;
+}
+
+.blocklyToolboxCategory:hover {
+  background-color: #161e2e !important;
+}
+
+.blocklyToolboxCategoryLabel {
+  color: #cbd5e1 !important;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, sans-serif !important;
+  font-size: 12px !important;
+  font-weight: 500 !important;
+  letter-spacing: 0.01em;
+}
+
+.blocklyToolboxSelected {
+  background-color: #1a2436 !important;
+}
+
+.blocklyToolboxSelected .blocklyToolboxCategoryLabel {
+  color: #f8fafc !important;
+  font-weight: 600 !important;
+}
+
+.blocklyFlyoutBackground {
+  fill: #111827 !important;
+  fill-opacity: 0.98 !important;
+}
+
+.blocklyText {
+  fill: #f1f5f9 !important;
+}
+
+.blocklyEditableText > rect,
+.blocklyFieldRect {
+  fill: rgba(9, 13, 20, 0.52) !important;
+  stroke: rgba(148, 163, 184, 0.25) !important;
+}
+
+.blocklyEditableText:hover > rect,
+.blocklyFieldRect:hover {
+  stroke: rgba(148, 163, 184, 0.55) !important;
+}
+
+.blocklyHtmlInput {
+  background-color: #090d14 !important;
+  color: #f8fafc !important;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace !important;
+  border: 1px solid #475569 !important;
+  border-radius: 3px;
+}
+
+.blocklyDropDownDiv {
+  background-color: #111827 !important;
+  border: 1px solid #1e293b !important;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5) !important;
+}
+
+.blocklyWidgetDiv .blocklyMenu {
+  background-color: #111827 !important;
+  border: 1px solid #1e293b !important;
+}
+
+.blocklyDropDownDiv .blocklyMenuItem,
+.blocklyWidgetDiv .blocklyMenuItem {
+  color: #e2e8f0 !important;
+}
+
+.blocklyDropDownDiv .blocklyMenuItemHighlight,
+.blocklyWidgetDiv .blocklyMenuItemHighlight {
+  background-color: #1f2937 !important;
+}
